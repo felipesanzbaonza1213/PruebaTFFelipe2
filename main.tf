@@ -21,7 +21,7 @@ terraform {
 
 
 provider "aws" {
-  region = "eu-south-2"
+  region = "eu-north-1"
 }
 
 resource "random_pet" "sg" {}
